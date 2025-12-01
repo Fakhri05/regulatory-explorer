@@ -59,7 +59,7 @@ The AI interprets these queries, identifies relevant filing types (e.g. `10‑K`
 | Challenge Area | Implementation |
 |----------------|----------------|
 | Regulatory Data | Chose **SEC EDGAR API** (stable, open, JSON‑ready). |
-| AI Provider | Used **Google Gemini (Flash 1.5)** for low latency + free key. |
+| AI Provider | Used **Google Gemini (Flash 2.5)** for low latency + free key. |
 | AI Purpose | Intent detection and query understanding (AI‑Search). |
 | Frontend | Chose React + Tailwind for fast UI iteration. |
 | Scope | Focused on the 2 main requirements — Data Interface + AI search. |
