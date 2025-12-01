@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-linear-to-br from-indigo-50 via-blue-50 to-indigo-100 text-gray-800 antialiased;
+}
